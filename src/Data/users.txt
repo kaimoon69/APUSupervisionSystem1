@@ -1,0 +1,4 @@
+john123,password123,John Doe,john@student.apu.edu,STUDENT 
+super1,pass123,Dr. Smith,smith@apu.edu,SUPERVISOR 
+admin1,admin123,System Admin,admin@apu.edu,ADMIN 
+ 

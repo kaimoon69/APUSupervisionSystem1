@@ -1,0 +1,1 @@
+john123|password123|John Doe|john@student.apu.edu|S12345|APU2F2312SE|DIT|super1 
